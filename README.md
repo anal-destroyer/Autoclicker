@@ -1,2 +1,2 @@
 # Autoclicker
-kuni
+
